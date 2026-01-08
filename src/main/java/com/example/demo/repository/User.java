@@ -6,13 +6,13 @@ import java.time.LocalDate;
 import java.util.UUID;
 
 @Entity
-@Table(name = "users") // match name with tables name
+//@Table(name = "users") // match name with tables name
 public class User {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY) // do not generate id here
     private UUID id;
-    @Column(name = "name") // match names of columns
+//    @Column(name = "name") // match names of columns
     private String name;
     private String email;
     private LocalDate birth;
